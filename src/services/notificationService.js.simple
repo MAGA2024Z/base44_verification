@@ -1,0 +1,14 @@
+const nodemailer = require('nodemailer');
+const twilio = require('twilio');
+
+class NotificationService {
+  constructor() {
+    console.log('NotificationService initialized');
+  }
+  
+  async sendVerificationResult() {
+    console.log('sendVerificationResult called');
+  }
+}
+
+module.exports = new NotificationService();
